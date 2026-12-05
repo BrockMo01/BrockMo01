@@ -1,4 +1,14 @@
-## Hi there 👋
+# About Me
+My name is Brock Jones (He/Him) and I am currently a computer science major at Colorado Technical University while working full-time at McDonald's. 
+- Projected graduation: July 2027
+- Location: West Virginia
+- Interested in mechatronics, microcontrollers, 3D-printing, motorsports and game development
+- Currently working on F1 data visualization tools with the FastF1 Python api
+
+## How to reach me:
+- Brockmo2003@gmail.com
+- [LinkedIn](linkedin.com/in/brock-jones-0417a6217)
+
 
 <!--
 **BrockMo01/BrockMo01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
