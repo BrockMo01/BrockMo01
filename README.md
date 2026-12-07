@@ -1,7 +1,6 @@
 # About Me
 My name is Brock Jones (He/Him) and I am currently a computer science major at Colorado Technical University while working full-time at McDonald's. 
 - Projected graduation: July 2027
-- Location: West Virginia
 - Interested in mechatronics, microcontrollers, 3D-printing, motorsports and game development
 - Currently working on F1 data visualization tools with the FastF1 Python api
 
